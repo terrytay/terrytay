@@ -8,6 +8,4 @@ Computer Engineering graduate with a strong background in building secure, data-
 [<img align="left" alt="Txrry | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
 [<img align="left" alt="Txrry | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
 
-
-[instagram]: https://instagram.com/petitepupu
 [linkedin]: https://linkedin.com/in/terrytay
